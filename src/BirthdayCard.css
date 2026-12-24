@@ -1,0 +1,204 @@
+
+.card-page {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 20px;
+  background: linear-gradient(
+    135deg,
+    #ffe0ec,
+    #e8d9ff,
+    #fff0d5
+  );
+}
+
+.birthday-card {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 650px;
+  padding: 45px 40px;
+  text-align: center;
+  background: linear-gradient(
+    145deg,
+    #fffafd,
+    #fff0f6
+  );
+  border: 2px solid #f4c5dc;
+  border-radius: 25px;
+  box-shadow: 0 18px 50px rgba(160, 75, 130, 0.2);
+  animation: cardReveal 1.2s ease;
+}
+
+.card-top {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  font-size: 35px;
+  margin-bottom: 25px;
+}
+
+.card-label {
+  color: #b65c91;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  margin-bottom: 18px;
+}
+
+.birthday-card h1 {
+  color: #d63384;
+  font-family: Georgia, serif;
+  font-size: 48px;
+  font-style: italic;
+  margin-bottom: 12px;
+}
+
+.birthday-card h2 {
+  color: #8748b5;
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.card-divider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  color: #e77eac;
+  font-size: 23px;
+  margin: 20px 0;
+}
+
+.card-message {
+  max-width: 480px;
+  margin: auto;
+  color: #79546a;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.card-gift {
+  font-size: 55px;
+  margin: 20px 0;
+  animation: giftFloat 2s infinite ease-in-out;
+}
+
+.card-ending {
+  color: #b34d83;
+  font-size: 17px;
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+.birthday-card h3 {
+  color: #d63384;
+  font-size: 19px;
+  margin-bottom: 25px;
+}
+
+.birthday-card button {
+  padding: 14px 32px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(
+    135deg,
+    #ff5c9a,
+    #b65cff
+  );
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.birthday-card button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(190, 65, 145, 0.3);
+}
+
+.card-sparkle {
+  position: absolute;
+  color: #d65e9c;
+  font-size: 35px;
+  animation: sparkleFloat 3s infinite ease-in-out;
+}
+
+.sparkle1 {
+  top: 12%;
+  left: 12%;
+}
+
+.sparkle2 {
+  top: 20%;
+  right: 12%;
+  animation-delay: 1s;
+}
+
+.sparkle3 {
+  bottom: 12%;
+  right: 15%;
+  animation-delay: 1.5s;
+}
+
+@keyframes cardReveal {
+  from {
+    opacity: 0;
+    transform: translateY(25px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes giftFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes sparkleFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0.6;
+  }
+  50% {
+    transform: translateY(-15px) rotate(20deg);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .birthday-card {
+    padding: 35px 20px;
+  }
+
+  .birthday-card h1 {
+    font-size: 34px;
+  }
+
+  .birthday-card h2 {
+    font-size: 29px;
+  }
+
+  .card-message {
+    font-size: 14px;
+  }
+
+  .card-top {
+    font-size: 27px;
+  }
+
+  .card-sparkle {
+    font-size: 23px;
+  }
+}

@@ -1,0 +1,123 @@
+.welcome-page {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+
+  background: linear-gradient(
+    135deg,
+    #ffe0eb,
+    #f4dfff,
+    #fff0d9,
+    #ffdce8
+  );
+  background-size: 300% 300%;
+  animation: backgroundMove 10s ease infinite;
+}
+
+/* Light confetti */
+.welcome-page::before,
+.welcome-page::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+
+  background-image:
+    radial-gradient(circle, #ff80ab 2px, transparent 3px),
+    radial-gradient(circle, #ffd166 2px, transparent 3px),
+    radial-gradient(circle, #a78bfa 2px, transparent 3px),
+    radial-gradient(circle, #80d8ff 2px, transparent 3px);
+
+  background-size:
+    180px 200px,
+    220px 240px,
+    250px 210px,
+    200px 260px;
+
+  background-position:
+    10px 20px,
+    60px 80px,
+    100px 30px,
+    30px 120px;
+
+  animation: confettiFloat 15s linear infinite;
+  opacity: 0.35;
+}
+
+.welcome-page::after {
+  opacity: 0.2;
+  transform: rotate(15deg);
+  animation-duration: 20s;
+}
+
+.welcome-page h1 {
+  position: relative;
+  z-index: 1;
+  font-size: 55px;
+  font-weight: 800;
+  color: #a83275;
+  margin-bottom: 22px;
+  text-shadow: 2px 3px 8px rgba(168, 50, 117, 0.15);
+}
+
+.welcome-page p {
+  position: relative;
+  z-index: 1;
+  font-size: 19px;
+  color: #714568;
+  margin-bottom: 12px;
+}
+
+.start-btn {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  margin-top: 28px;
+  padding: 16px 38px;
+  border-radius: 35px;
+  background: linear-gradient(135deg, #ff5c9a, #b65cff);
+  color: white;
+  font-size: 17px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 8px 22px rgba(190, 65, 145, 0.3);
+  transition: 0.3s ease;
+}
+
+.start-btn:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 12px 28px rgba(190, 65, 145, 0.4);
+}
+
+@keyframes backgroundMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes confettiFloat {
+  from {
+    background-position: 10px 0, 60px 30px,
+                         100px 10px, 30px 50px;
+  }
+  to {
+    background-position: 10px 300px, 60px 330px,
+                         100px 310px, 30px 350px;
+  }
+}
+
+@media (max-width: 600px) {
+  .welcome-page h1 {
+    font-size: 36px;
+  }
+
+  .welcome-page p {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,129 @@
+
+.emoji-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  background: linear-gradient(135deg, #ffe0eb, #e8d9ff, #fff0d5);
+}
+
+.emoji-container {
+  width: 100%;
+  max-width: 650px;
+  padding: 35px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 25px;
+  box-shadow: 0 12px 35px rgba(150, 80, 130, 0.15);
+}
+
+.emoji-container h1 {
+  color: #d63384;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.emoji-container p {
+  color: #714568;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.emoji-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  max-width: 430px;
+  margin: 25px auto;
+}
+
+.emoji-card {
+  aspect-ratio: 1;
+  border: 2px solid #e9b5e9;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #ff72ad, #b65cff);
+  color: white;
+  font-size: 35px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.emoji-card:hover:not(:disabled) {
+  transform: translateY(-5px);
+}
+
+.emoji-card.visible {
+  background: white;
+  color: #8045b5;
+  border-color: #c58be8;
+}
+
+.emoji-card.matched {
+  background: #e0ffe9;
+  border-color: #72d69a;
+}
+
+.emoji-container h3 {
+  color: #8045b5;
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.game-success {
+  margin-top: 25px;
+  animation: success 0.7s ease;
+}
+
+.game-success h2 {
+  color: #d63384;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.game-success button {
+  padding: 14px 28px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #ff5c9a, #b65cff);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.game-success button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(190, 65, 145, 0.3);
+}
+
+@keyframes success {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 600px) {
+  .emoji-container {
+    padding: 22px 15px;
+  }
+
+  .emoji-container h1 {
+    font-size: 25px;
+  }
+
+  .emoji-grid {
+    gap: 10px;
+  }
+
+  .emoji-card {
+    font-size: 27px;
+  }
+}

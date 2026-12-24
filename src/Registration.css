@@ -1,0 +1,108 @@
+
+.hacker-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: #050b08;
+  font-family: "Courier New", monospace;
+  color: #00ff88;
+}
+
+.terminal-box {
+  width: 100%;
+  max-width: 650px;
+  padding: 40px;
+  background: #0b1510;
+  border: 1px solid #00ff88;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(0, 255, 136, 0.2);
+}
+
+.terminal-top {
+  color: #8affbd;
+  font-size: 13px;
+  border-bottom: 1px solid #24583d;
+  padding-bottom: 15px;
+  margin-bottom: 35px;
+}
+
+.terminal-box h1 {
+  font-size: 32px;
+  margin-bottom: 25px;
+  text-shadow: 0 0 12px #00ff88;
+  letter-spacing: 3px;
+}
+
+.terminal-text {
+  color: #a4ffc9;
+  font-size: 15px;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.terminal-box input {
+  width: 100%;
+  padding: 15px;
+  margin-top: 25px;
+  background: #020805;
+  border: 1px solid #00ff88;
+  border-radius: 5px;
+  outline: none;
+  color: #00ff88;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+.terminal-box input::placeholder {
+  color: #527b63;
+}
+
+.terminal-box input:focus {
+  box-shadow: 0 0 12px rgba(0, 255, 136, 0.3);
+}
+
+.terminal-box button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 20px;
+  background: #00ff88;
+  color: #031108;
+  border: none;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.terminal-box button:hover {
+  background: #8affbd;
+  box-shadow: 0 0 18px #00ff88;
+  transform: translateY(-2px);
+}
+
+.terminal-footer {
+  margin-top: 30px;
+  font-size: 12px;
+  color: #65a982;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0.3;
+  }
+}
+
+@media (max-width: 600px) {
+  .terminal-box {
+    padding: 25px;
+  }
+
+  .terminal-box h1 {
+    font-size: 23px;
+  }
+}
